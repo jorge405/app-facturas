@@ -1,0 +1,69 @@
+{
+  "invoices": [
+    {
+      "id": "cli-001",
+      "customerId": "C12345",
+      "servicio": "Electricidad",
+      "periodo": "2025-09",
+      "monto": 125.50,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-002",
+      "customerId": "C12345",
+      "servicio": "Agua",
+      "periodo": "2025-09",
+      "monto": 30.75,
+      "estado": "pagado"
+    },
+    {
+      "id": "cli-003",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-004",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-005",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-006",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-007",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    },
+    {
+      "id": "cli-008",
+      "customerId": "C98765",
+      "servicio": "Gas",
+      "periodo": "2025-08",
+      "monto": 45.00,
+      "estado": "pendiente"
+    }
+  ],
+  "payments": []
+}
